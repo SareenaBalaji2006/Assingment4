@@ -1,0 +1,70 @@
+CREATE AN INTERFACE FOR PLAYABLE WITH CLASSES FOOTBALL,VOLLEYBALL,BASKETBALL.
+
+PROGRAM:
+
+
+interface Playable {
+    void play();
+    int getNumberOfPlayers();
+}
+
+
+class Football implements Playable {
+    public void play() {
+        System.out.println("Playing Football...");
+    }
+
+    public int getNumberOfPlayers() {
+        return 11;
+    }
+}
+
+
+class Volleyball implements Playable {
+    public void play() {
+        System.out.println("Playing Volleyball...");
+    }
+
+    public int getNumberOfPlayers() {
+        return 6;
+    }
+}
+
+
+class Basketball implements Playable {
+    public void play() {
+        System.out.println("Playing Basketball...");
+    }
+
+    public int getNumberOfPlayers() {
+        return 5;
+    }
+}
+
+
+public class Main {
+    public static void main(String[] args) {
+        
+        Playable f = new Football();
+        Playable v = new Volleyball();
+        Playable b = new Basketball();
+
+        f.play();
+        System.out.println("Players needed: " + f.getNumberOfPlayers());
+
+        v.play();
+        System.out.println("Players needed: " + v.getNumberOfPlayers());
+
+        b.play();
+        System.out.println("Players needed: " + b.getNumberOfPlayers());
+    }
+}
+
+
+OUTPUT:
+Playing Football....
+Players needed:11
+playing Volleyball....
+Players needed:6
+Playing Basketball....
+Players needed:5

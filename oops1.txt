@@ -1,0 +1,28 @@
+WRITE A PROGRAM THAT DISPLAYS THE SALES TAX WITH TWO DIGITS AFTER THE DECIMAL POINT
+
+
+PROGRAM:
+
+import java.util.Scanner;
+public class SalesTaxCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter purchase amount: ");
+        double amount = sc.nextDouble();
+        System.out.print("Enter tax rate (in %): ");
+        double taxRate = sc.nextDouble();
+        double salesTax = amount * (taxRate / 100);
+        double totalAmount = amount + salesTax;
+        System.out.printf("Sales Tax   = %.2f%n", salesTax);
+        System.out.printf("Total Amount = %.2f%n", totalAmount);
+        sc.close();
+    }
+}
+
+
+OUTPUT:
+
+Enter purchase amount:1000
+Enter tax rate:12%
+sales tax=120.00
+Total Amount=1120.00
